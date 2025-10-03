@@ -1,0 +1,3 @@
+﻿  prack2_3.cpp
+C:\ЕП\prack2\prack2\prack2_#\prack2_3.cpp(43,15): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+  prack2_#.vcxproj -> C:\ЕП\prack2\prack2\x64\Debug\prack2_3.exe
